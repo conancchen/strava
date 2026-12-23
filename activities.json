@@ -1,5 +1,14 @@
 [
   {
+    "id": 21439564996,
+    "type": "Ride",
+    "date": "2026-12-23",
+    "start_date": "2026-12-22T22:56:38Z",
+    "distance_m": 92426.1,
+    "moving_time_s": 13264,
+    "is_race": false
+  },
+  {
     "id": 21428120797,
     "type": "Ride",
     "date": "2026-12-22",
