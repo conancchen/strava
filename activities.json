@@ -9,6 +9,15 @@
     "is_race": false
   },
   {
+    "id": 21473356155,
+    "type": "Ride",
+    "date": "2026-12-26",
+    "start_date": "2026-12-25T22:57:02Z",
+    "distance_m": 190889,
+    "moving_time_s": 23943,
+    "is_race": false
+  },
+  {
     "id": 21460356625,
     "type": "Ride",
     "date": "2026-12-25",
